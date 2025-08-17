@@ -1,4 +1,4 @@
-<template>
+<!-- <template>
   <div id="app">
     <nav>
       <router-link to="/">Home</router-link> |
@@ -28,5 +28,29 @@ nav a {
 
 nav a.router-link-exact-active {
   color: #42b983;
+}
+</style> -->
+<template>
+  <div id="app">
+    <ImageGallery />
+  </div>
+</template>
+
+<script>
+import ImageGallery from './components/ImageGallery.vue';
+
+export default {
+  name: 'App',
+  components: {
+    ImageGallery
+  }
+};
+</script>
+
+<style>
+#app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
 }
 </style>
